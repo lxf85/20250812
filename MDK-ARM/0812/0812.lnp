@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"0812\startup_stm32f405xx.o"
+"0812\main.o"
+"0812\gpio.o"
+"0812\stm32f4xx_it.o"
+"0812\stm32f4xx_hal_msp.o"
+"0812\stm32f4xx_hal_rcc.o"
+"0812\stm32f4xx_hal_rcc_ex.o"
+"0812\stm32f4xx_hal_flash.o"
+"0812\stm32f4xx_hal_flash_ex.o"
+"0812\stm32f4xx_hal_flash_ramfunc.o"
+"0812\stm32f4xx_hal_gpio.o"
+"0812\stm32f4xx_hal_dma_ex.o"
+"0812\stm32f4xx_hal_dma.o"
+"0812\stm32f4xx_hal_pwr.o"
+"0812\stm32f4xx_hal_pwr_ex.o"
+"0812\stm32f4xx_hal_cortex.o"
+"0812\stm32f4xx_hal.o"
+"0812\stm32f4xx_hal_exti.o"
+"0812\system_stm32f4xx.o"
+"0812\retarget_io.o"
+"0812\stdout_evr.o"
+"0812\eventrecorder.o"
+--strict --scatter "0812\0812.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "0812.map" -o 0812\0812.axf

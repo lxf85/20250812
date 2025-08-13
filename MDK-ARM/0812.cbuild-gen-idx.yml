@@ -1,0 +1,13 @@
+build-gen-idx:
+  generated-by: uVision version 5.40.0.0
+  generators:
+    - board: ""
+      device: STM32F405RGTx
+      id: CubeMX
+      output: C:/Users/Administrator/Desktop/STM32Project/0812/MDK-ARM/STM32CubeMX/0812/
+      project-type: single-core
+      cbuild-gens:
+        - cbuild-gen: C:/Users/Administrator/Desktop/STM32Project/0812/MDK-ARM/0812.0812.cbuild-gen.yml
+          configuration: .0812
+          name: C:/Users/Administrator/Desktop/STM32Project/0812/MDK-ARM/STM32CubeMX/0812/0812.cgen.yml
+          project: 0812
